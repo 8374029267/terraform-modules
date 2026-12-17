@@ -8,3 +8,8 @@ output "hr_lake" {
 output "welcome_key" {
   value = module.welcome_file.file_key
 }
+
+output "demo_secret_output" {
+  value     = var.demo_secret
+  sensitive = true
+}
